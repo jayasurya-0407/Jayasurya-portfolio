@@ -4,18 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <>
-        <div>My logo</div>
-        <div>
+    <header>
+        <div class="logo">My logo</div>
+        <nav>
             <a href="#Home">Home</a>
             <a href="#About">About</a>
             <a href="#Contact">Contact</a>
             <a href="#Project">Project</a>
-        </div>
+        </nav>
         <section id="Home">
-            <h1>Jaya Surya</h1> 
+            <h1>JAYA SURYA</h1>
             <h2>I'm a fullstack developer</h2>
         </section>
         <section id="About">
@@ -24,7 +25,7 @@
         <section>
             <h2>Education</h2>
             <ul>
-                <h3>Bachelor of Technology in Computer Science Engineerin</h3>
+                <h3>Bachelor of Technology in Computer Science Engineering</h3>
                 <li>Achariya College of Engineering Technology | Persuing</li>
                 <h3>Board of Higher Secondary Education</h3>
                 <li>St.Joseph's Higher Secondary School</li>
@@ -55,13 +56,32 @@
         <section>
             <h2>Achievements & Internship</h2>
             <h3>Lenovo Pvt Limited</h3>
-            <p>Completed a 10-day internship at Lenovo Pvt. Ltd., gaining practical exposure to corporate workflows and professional practices.</p>
+                <ul>
+                    <li>Completed a 10-day internship at Lenovo Pvt. Ltd., gaining practical exposure to corporate workflows and professional practices.</li>
+                </ul>
             <h3>Sai Ram College Engineering Technology</h3>
-            <p>Achieved 1st Prize in Circuit Debugging, demonstrating strong analytical and troubleshooting skills.</p>            
+                <ul>
+                    <li>Achieved 1st Prize in Circuit Debugging, demonstrating strong analytical and troubleshooting skills.</li>            
         </section>
         <section id="Contact">
-            <h4>Email</h4>
-        </section>
+        <h2>Contact Me</h2>
+
+    <form action="#" method="post" class="contact-form">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="phone">Your Phone</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
     </header>
 </body>
 </html>
