@@ -1,20 +1,91 @@
+/* ===== GLOBAL ===== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #E8D9C4;   /* Pale */
+    color: #3E160C;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: #050A30;   /* Off-Navy */
+    padding: 18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #E8D9C4;
+    font-weight: 600;
+}
+
+nav a {
+    color: #E8D9C4;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #785D32; /* Gold */
+}
+
+/* ===== SECTIONS ===== */
+.content-section {
+    background: white;
+    margin: 25px 50px;
+    padding: 35px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* ===== CONTACT SECTION ===== */
 #Contact {
-    padding: 60px 20px;
-    background: #f5f5f5;
-    text-align: center;
+    background-color: #050A30;   /* Off-Navy */
+    color: #E8D9C4;
+}
+
+/* Heading */
+#Contact h2 {
+    color: #E8D9C4;
+    margin-bottom: 20px;
+}
+
+/* Contact Details */
+.contact-details {
+    background-color: #3E160C;   /* Rough */
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.contact-details p {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+/* Links */
+.contact-details a {
+    color: #E8D9C4;
+    text-decoration: none;
+}
+
+.contact-details a:hover {
+    color: #785D32;   /* Gold */
+}
+
+/* ===== FORM ===== */
+.contact-form-wrapper {
+    background-color: #E8D9C4;   /* Pale */
+    padding: 25px;
+    border-radius: 10px;
 }
 
 .contact-form {
-    max-width: 500px;
-    margin: auto;
     display: flex;
     flex-direction: column;
-    gap: 15px;
-}
-
-.contact-form label {
-    text-align: left;
-    font-weight: bold;
+    gap: 12px;
 }
 
 .contact-form input,
@@ -25,17 +96,80 @@
     font-size: 14px;
 }
 
+/* Focus */
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #785D32;
+}
+
+/* Button */
 .contact-form button {
-    padding: 12px;
-    border: none;
+    padding: 10px;
     border-radius: 6px;
-    background-color: #2e7d32;
+    border: none;
+    background-color: #785D32;  /* Gold */
     color: white;
-    font-size: 16px;
+    font-weight: 600;
     cursor: pointer;
     transition: 0.3s;
 }
 
 .contact-form button:hover {
-    background-color: #1b5e20;
+    background-color: #3E160C;
+}
+
+/* ===== COPYRIGHT ===== */
+.footer-text {
+    margin-top: 20px;
+    font-size: 12px;
+    text-align: center;
+    opacity: 0.7;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .content-section {
+        margin: 15px;
+    }
+}
+
+/* ===== HERO SECTION ===== */
+.hero-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #EFDFBB;
+}
+
+/* Hero Card */
+.hero-card {
+    width: 100%;
+    max-width: 1200px;
+    background-color: #722F37;
+    color: #EFDFBB;
+    border-radius: 16px;
+    padding: 60px 20px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* Name */
+.hero-card h1 {
+    font-size: 44px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+.hero-card p {
+    font-size: 16px;
+    opacity: 0.85;
 }

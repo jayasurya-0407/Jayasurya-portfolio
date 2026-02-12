@@ -3,85 +3,139 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Jaya Surya | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <!-- ===== HEADER ===== -->
     <header>
-        <div class="logo">My logo</div>
+        <div class="logo">My Logo</div>
         <nav>
             <a href="#Home">Home</a>
-            <a href="#About">About</a>
-            <a href="#Contact">Contact</a>
+            <a href="#About">About me</a>
             <a href="#Project">Project</a>
+            <a href="#Contact">Contact</a>
         </nav>
-        <section id="Home">
-            <h1>JAYA SURYA</h1>
-            <h2>I'm a fullstack developer</h2>
-        </section>
-        <section id="About">
-            <p>I am a motivated student with a keen interest in software development and emerging technologies. Through academic projects and self-learning, I have gained hands-on experience in areas such as web design, programming, and machine learning. I am enthusiastic about expanding my knowledge, tackling challenges, and building impactful digital solutions.</p>
-        </section>
-        <section>
-            <h2>Education</h2>
-            <ul>
-                <h3>Bachelor of Technology in Computer Science Engineering</h3>
-                <li>Achariya College of Engineering Technology | Persuing</li>
-                <h3>Board of Higher Secondary Education</h3>
-                <li>St.Joseph's Higher Secondary School</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Skill</h2>
-            <ul>
-                <li>Html</li>
-                <li>Python</li>
-                <li>Java</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Tools</h2>
-            <ul>
-                <li>PowerBI</li>
-                <li>Canva</li>
-                <li>Photoshop</li>
-                <li>Adobe Express</li>
-                <li>EasyEDA</li>
-                <li>Firebase</li>
-                <li>Kaggle</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Achievements & Internship</h2>
-            <h3>Lenovo Pvt Limited</h3>
-                <ul>
-                    <li>Completed a 10-day internship at Lenovo Pvt. Ltd., gaining practical exposure to corporate workflows and professional practices.</li>
-                </ul>
-            <h3>Sai Ram College Engineering Technology</h3>
-                <ul>
-                    <li>Achieved 1st Prize in Circuit Debugging, demonstrating strong analytical and troubleshooting skills.</li>            
-        </section>
-        <section id="Contact">
-        <h2>Contact Me</h2>
-
-    <form action="#" method="post" class="contact-form">
-        <label for="name">Your Name</label>
-        <input type="text" id="name" name="name" placeholder="Enter your name" required>
-
-        <label for="email">Your Email</label>
-        <input type="email" id="email" name="email" placeholder="Enter your email" required>
-
-        <label for="phone">Your Phone</label>
-        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
-
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
-
-        <button type="submit">Send Message</button>
-    </form>
-</section>
     </header>
+
+    <!-- ===== HERO / HOME ===== -->
+    <section id="Home" class="hero-section">
+        <div class="hero-card">
+            <h1>Jaya Surya</h1>
+            <p>I'm a Fullstack Developer</p>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="About" class="content-section">
+        <h2>About Me</h2>
+        <p>
+            I am a motivated student with a keen interest in software development 
+            and emerging technologies. Through academic projects and self-learning, 
+            I have gained hands-on experience in web development, programming, 
+            and machine learning.
+        </p>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section class="content-section">
+        <h2>Education</h2>
+        <ul>
+            <li>
+                <strong>Bachelor of Technology in Computer Science Engineering</strong><br>
+                Achariya College of Engineering Technology | Pursuing
+            </li>
+            <li>
+                <strong>Higher Secondary Education</strong><br>
+                St. Joseph's Higher Secondary School
+            </li>
+        </ul>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="content-section">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>Java</li>
+        </ul>
+    </section>
+
+    <section id="Tools" class="content-section">
+        <h2>Tools</h2>
+        <ul class="tools-list">
+            <li>Canva</li>
+            <li>Power BI</li>
+            <li>Adobe Express</li>
+           <li>Kaggle</li>
+        </ul>
+    </section>
+
+    <section id="Achievements" class="content-section">
+        <h2>Achievements & Experience</h2>
+
+        <div class="achievement-item">
+        <h3>Lenovo Pvt Limited</h3>
+        <p>
+            Successfully completed a 10-day internship at Lenovo Pvt. Ltd., 
+            where I gained valuable exposure to corporate work culture, 
+            professional workflows, and real-world industry practices. 
+            This experience enhanced my understanding of teamwork, 
+            problem-solving, and technical adaptability in a dynamic environment.
+        </p>
+        </div>
+
+        <div class="achievement-item">
+        <h3>Sai Ram College of Engineering Technology</h3>
+        <p>
+            Secured 1st Prize in Circuit Debugging, demonstrating strong 
+            analytical thinking and troubleshooting skills. This achievement 
+            reflects my ability to identify complex issues, apply logical 
+            reasoning, and implement effective technical solutions under pressure.
+        </p>
+        </div>
+    </section>
+
+    <section id="Contact" class="content-section">
+    <h2>Contact Me</h2>
+
+    <!-- ===== CONTACT DETAILS ===== -->
+    <div class="contact-details">
+        <p><strong>Email:</strong> suryayeagriest@gmail.com</p>
+        <p><strong>Phone:</strong> +91 8122622389</p>
+        <p>
+            <strong>LinkedIn:</strong> 
+            <a href="https://linkedin.com/in/jayasurya0407" target="_blank">
+                linkedin.com/jayasurya0407
+            </a>
+        </p>
+        <p>
+            <strong>GitHub:</strong> 
+            <a href="https://github.com/jayasurya-0407" target="_blank">
+                github.com/jayasurya-0407
+            </a>
+        </p>
+    </div>
+
+    <!-- ===== CONTACT FORM ===== -->
+    <div class="contact-form-wrapper">
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="tel" placeholder="Your Phone Number">
+            <textarea rows="4" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+    <!-- ===== COPYRIGHT ===== -->
+    <p class="footer-text">
+        © 2026 Jaya Surya. All rights reserved.
+    </p>
+</section>
 </body>
 </html>
